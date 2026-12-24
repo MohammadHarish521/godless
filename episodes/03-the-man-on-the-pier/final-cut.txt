@@ -1,0 +1,49 @@
+GODLESS    /    03    /    THE MAN ON THE PIER
+Final cut record    •    v02
+
+GODLESS - Episode 03 - The Man on the Pier - v02.mp4
+Higgsfield Anime Studio    /    Hand-Drawn Anime Film    /    English
+1920 × 1080    /    24 fps    /    AAC stereo at 48 kHz
+Six 40-second generations, 600 credits in total. No paid retakes.
+All six sources are in their numbered scene folders. The title and closing card are original. Times below refer to the edited episode, rounded to milliseconds.
+
+00:00.000    01  •  Both Ways    •    38.833 s
+Neri hears the fisherman's prayer inside the copper horn. Sena says the pipes go both ways.
+
+00:38.833    Episode title    •    3.750 s
+Original motion typography with shore wash.
+
+00:42.583    02  •  The Blue Stove    •    38.792 s
+Mio receives a crescent mark. Ren calls up the pipe for Neri to find the blue stove.
+
+01:21.375    03  •  The Short Way    •    39.708 s
+Sena points Neri down the fish stairs, where the blue stove comes into view.
+
+02:01.083    04  •  Give It Back    •    39.042 s
+The fisherman asks for his burn back. The crescent returns, and he cools his hand in the basin.
+
+02:40.125    05  •  An Empty Hand    •    39.833 s
+The mark fades. Ren and Mio clasp hands below the bell.
+
+03:19.958    06  •  On Watch    •    39.708 s
+Tavi offers to take the next watch. Sena knocks and asks the caller's name.
+
+03:59.666    GODLESS    /    end card    •    2.750 s
+Original motion typography with shore wash.
+
+SOUND
+The first two taps call and the third answers. The sound of the water continues during the title and into the bell. The bell rises under the end of the card. Short room-tone overlaps soften changes of space, and a continuous layer of quiet stereo surf runs through the cut. The palm scene has a lower dialogue level, with extra control of the loudest lines. The edit preserves the full duration of each generated scene and keeps the voices in sync with the source picture.
+
+CONTINUITY
+A single wish has come back freely. The halo remains whole. The third line is still open, and Sena has spoken through another horn without breaking its seal. Neri remains on the pier. Ren and Mio are together below. The next story in the season plan is No Clapper.
+
+Minor drawing changes include the curve of the mark on the palm, the pier stall and the position of Neri's star clip. The original script describes the intended staging. Use the finished cut for continuity.
+
+DELIVERY
+The second mix carries the bell tone through the title transition. It is the selected master in Deliverables.
+5,818 frames, 242.417 seconds of picture and 242.416 seconds of sound from zero.
+Integrated loudness −23.4 LUFS, true peak −2.4 dBTP.
+The seven adjacent 100 ms RMS changes in dB are 0.9, 1.0, 0.5, 2.4, 1.2, 0.6 and 1.2.
+Checks included speech timing, sampled footage, encoded sound levels and join frames. No complete listening review.
+SHA-256ead8e656173f49be118984c83d0c
+

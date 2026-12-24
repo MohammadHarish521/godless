@@ -1,0 +1,14 @@
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.webm
+*.part
+*.log
+*.env
+.env.*
+__pycache__/
+.venv/
+renders/
+private/
+credentials*

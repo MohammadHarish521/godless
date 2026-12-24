@@ -1,0 +1,55 @@
+GODLESS   /   02   /   KNOCK BACK
+Final cut record   •   v02
+
+The four-minute English episode uses seven Anime Studio clips, an original moving harbor chart, an episode title and material from the v03 cut of The Borrowed Sky. All times below refer to the start of the selected material in the finished episode. The script and timed shot list in this folder describe the earlier plan.
+
+MASTER
+GODLESS - Episode 02 - Knock Back - v02.mp4
+1920 × 1080   /   24 fps   /   5,760 frames   /   stereo AAC
+Higgsfield Anime Studio   /   Hand-Drawn Anime Film   /   English
+The corrected mix is v02. The first export remains in Deliverables.
+
+00:00.000   Ren remembers the knock
+Episode 1 v03, source intervals 62.792–69.292 s, 74.333–77.000 s and 106.208–117.250 s. Ren explains the family signal, remembers how long Mio has been gone and offers his breath.
+
+00:20.209   Episode title
+The three marks follow the timing of the knocks.
+
+00:23.459   01  •  Whose Breath
+Ren’s face replaces Neri’s reflection. Jack explains the cost of the breath. A shadow covers the bowl.
+
+00:51.876   02  •  An Unfinished Bargain
+Neri interrupts Sena’s bargain. Sena warns her against answering. Neri replies with the tuning fork. The two quick knocks and delayed third beat are reinforced in the mix.
+
+01:20.459   03  •  Two Quick, Then One
+Mio recognizes an answer. She calls for the mill pump, knocks again and holds Ren as the water reaches the flared copper pipe.
+
+01:50.084   04  •  The Divers' Mill
+Tavi and Neri run up the aqueduct beside the air main and enter the windmill. Neri’s star clip is obscured or missing in some angles.
+
+02:19.459   05  •  The Quiet Pipe
+An animated chart replaces the scripted search. Twelve lines connect the mill to the bells. Three pulses mark line 03 and lead to the anchor seal. This section has no dialogue.
+
+02:31.959   06  •  Her Seal
+The anchor matches the pin on Sena’s uniform. The third knock never comes. Neri opens the valve and Tavi releases the brake. The interrupted signal is an audio edit.
+
+03:00.667   07  •  Introduce Yourself
+The air clears the dais. Ren wakes. Mio embraces him. Neri answers through the line and the two strangers exchange names.
+
+03:29.959   08  •  Eleven More
+The other horns begin calling. The broken seal lies at Sena’s feet. Her answer is seven years. The date matches Ren’s account of Mio’s death. The exact number of other horns is established by the chart.
+
+03:59.042   GODLESS
+Episode 1 v03, source interval 119.042–120.000 s.
+
+PRODUCTION
+All seven completed 1080p Studio scenes play at their full returned lengths. Character references came from the pilot and the project library. Concept boards guided the staging and palette. Neri's breath, the interrupted knock and the anchor on Sena's cape are the main links between scenes.
+
+The original fifth scene was flagged and produced no footage. The animated chart in folder 05 is the selected source. No second paid attempt was submitted. The observed net cost was 525 credits after a 75-credit return.
+
+For the next episode, Neri has opened one line. Eleven are still sealed. Sena has heard them for seven years. The reason she kept them shut remains unresolved.
+
+DELIVERY CHECKS
+Both tracks run 240 seconds from zero. The v02 mix measures −22.6 LUFS integrated and −2.2 dBTP. The original sources remain in their episode folders. A revised clinic mix softens the bowl strike and the pipe taps. The finished video is in Deliverables.
+SHA-256   a9e13538fd7541afe370cb8792bd49c306680ddebbdd79a1b68f5b91ab07c875
+
